@@ -48,7 +48,7 @@ export const teamGroups: readonly TeamGroup[] = [
     members: [
       { role: "秘書長", name: "空缺", vacant: true },
       { role: "副秘書長", name: "劉訊志" },
-      { role: "副秘書長", name: "陳冠聿" },
+      { role: "副秘書長", name: "空缺", vacant: true },
       { role: "副秘書長", name: "劉曉陽" },
     ],
   },
